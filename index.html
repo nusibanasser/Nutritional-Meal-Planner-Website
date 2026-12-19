@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlanner</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">NutriPlanner 🥗</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#" onclick="showPage('home')">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('favorites')">Favorites <span id="favCount" class="badge bg-warning text-dark">0</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('calculator')">Calculator</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" onclick="showPage('contact')">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home-section" class="container py-4">
+        <!-- Search and Filter Box -->
+        <div class="card p-4 mb-4 shadow-sm border-0">
+            <div class="row g-3">
+                <!-- البحث -->
+                <div class="col-md-6">
+                    <label class="form-label fw-bold">Search:</label>
+                    <input type="text" id="searchInput" class="form-control" placeholder="E.g. Chicken, Salad..." onkeyup="render()">
+                </div>
+                <!-- فلتر التصنيف -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">Category:</label>
+                    <select id="categoryFilter" class="form-select" onchange="render()">
+                        <option value="all">All Categories</option>
+                        <option value="breakfast">Breakfast</option>
+                        <option value="lunch">Lunch</option>
+                        <option value="dinner">Dinner</option>
+                        <option value="snacks">Snacks</option>
+                        <option value="smoothies">Smoothies</option>
+                    </select>
+                </div>
+                <!-- فلتر الدايت -->
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">Diet Type:</label>
+                    <select id="dietFilter" class="form-select" onchange="render()">
+                        <option value="all">All Diets</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="keto">Keto</option>
+                        <option value="high protein">High Protein</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Meals Grid -->
+        <div id="mealList" class="row g-4"></div>
+    </section>
+
+    <!-- Favorites Section -->
+    <section id="favorites-section" class="container py-4 d-none">
+        <h2 class="text-center mb-4 text-danger">My Favorite Meals ❤️</h2>
+        <div id="favList" class="row g-4"></div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section id="calculator-section" class="container py-4 d-none">
+        <h2 class="text-center mb-4 text-primary">Nutrition Calculator</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card p-4 shadow-sm mb-3">
+                    <h5 class="card-title">Add Ingredient</h5>
+                    <input type="text" id="calcName" class="form-control mb-2" placeholder="Item Name (e.g. Apple)">
+                    <input type="number" id="calcCals" class="form-control mb-2" placeholder="Calories (e.g. 50)">
+                    <button onclick="addToCalc()" class="btn btn-primary w-100">Add to List</button>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card p-4 shadow-sm">
+                    <h5 class="card-title">Your List</h5>
+                    <ul id="calcList" class="list-group mb-3"></ul>
+                    <div class="alert alert-info">
+                        <strong>Total Calories:</strong> <span id="totalCals">0</span> kcal
+                    </div>
+                    <button onclick="clearCalc()" class="btn btn-outline-danger btn-sm w-100">Reset Calculator</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-section" class="container py-4 d-none">
+        <div class="row justify-content-center">
+            <div class="col-md-8 text-center">
+                <h2 class="mb-3">Contact Us</h2>
+                <p class="text-muted">Email: support@nutriplanner.com | Address: Doha, Qatar</p>
+                
+                <!-- Google Map -->
+                <div class="map-container mb-4 border rounded overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.6!2d51.53!3d25.28!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1" 
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+
+                <!-- Feedback Form -->
+                <div class="card p-4 text-start shadow-sm border-0">
+                    <h4 class="mb-3">Send Feedback</h4>
+                    <div class="mb-3">
+                        <label>Rating:</label>
+                        <select class="form-select">
+                            <option>⭐⭐⭐⭐⭐ Excellent</option>
+                            <option>⭐⭐⭐⭐ Very Good</option>
+                            <option>⭐⭐⭐ Good</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control" rows="3" placeholder="Message..."></textarea>
+                    </div>
+                    <button class="btn btn-success w-100" onclick="alert('Message Sent!')">Submit</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="mealModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="mName">Meal Name</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="mImage" src="" class="img-fluid rounded mb-3" style="width:100%; max-height:300px; object-fit:cover;">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6 class="text-success fw-bold">Ingredients:</h6>
+                            <ul id="mIngredients" class="list-group list-group-flush small"></ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="text-primary fw-bold">Steps:</h6>
+                            <ol id="mSteps" class="small"></ol>
+                        </div>
+                    </div>
+                    <div class="alert alert-secondary mt-3">
+                        <strong>Nutrition:</strong> <br>
+                        Protein: <span id="mProt"></span> | Carbs: <span id="mCarb"></span> | Fat: <span id="mFat"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
