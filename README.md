@@ -15,6 +15,13 @@ The website displays different meals with their images, calorie information, and
 - **Calorie Calculator:** A section for calorie-related calculations.
 - **Contact Us:** A page section for contacting the website.
 
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- JSON
+
 ## Project Purpose
 
 The main goal of NutriPlanner is to make healthy meal selection easier by providing organized meal information in a simple and user-friendly interface.
