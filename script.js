@@ -231,7 +231,7 @@ var meals = [
         "category": "Lunch",
         "calories": 280,
         "dietType": "Vegan",
-        "image": "https://thefirstmess.com/wp-content/uploads/2025/01/lentil-vegetable-soup-recipe-1.jpg?v=1",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhJkPVwlVt7mJmnUiMiaPSFl4c8ULgY7ku3wWD7fV8kA&s=10",
         "ingredients": [
             "1 cup Red lentils",
             "1 Carrot (chopped)",
