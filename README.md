@@ -1,4 +1,5 @@
 # NutriPlanner – Nutritional Meal Planner
+(images/nutriplanner-preview.jpg)
 
 NutriPlanner is a web-based meal planning project designed to help users explore healthy meal options and make better food choices.
 
