@@ -8,7 +8,7 @@ var meals = [
         "category":"Breakfast",
         "calories":250,
         "dietType":"Vegan",
-        "image":"img/mediterranean_avocado_toast.jpg",
+        "image":"mediterranean_avocado_toast.jpg",
         "ingredients":["1 slice bread","1/2 avocado","Salt","Pepper"],
         "steps":["Toast the bread.","Mash the avocado.","Spread on toast.","Season with salat and pepper."],
         "nutrition":{
@@ -23,7 +23,7 @@ var meals = [
         "category":"Lunch",
         "calories":400,
         "dietType":"High protein",
-        "image":"img/grilled-chicken-salad-02.jpg",
+        "image":"grilled-chicken-salad-02.jpg",
         "ingredients":["Chicken breast","Lettuce","Cucmber","Olive Oil"],
         "steps":["Grill the chicken.","Chop vegetables.","Mix all in a bowl."],
         "nutrition":{
@@ -38,7 +38,7 @@ var meals = [
         "category":"Breakfast",
         "calories":431,
         "dietType":"Balanced diet",
-        "image":"img/banana-overnight-oats-3.jpg",
+        "image":"banana-overnight-oats-3.jpg",
         "ingredients":["cup rolled oats 1/2","cup almond milk(or milk of choice)1 ","mashed banana1," ,"tbsp chia seeds 2","Optional toppings: fresh berries- nuts- a drizzle of honey."],
         "steps":["in the mason jar or a bowl, stir together the oats, almond milk, mashed banana, chia seeds ,and cinnamon.",
         "Close the jar (if using) or cover the bowl and shake well, then place in the fridge.",
