@@ -29,3 +29,7 @@ The main goal of NutriPlanner is to make healthy meal selection easier by provid
 ## Project Type
 
 Academic Web Development Project
+
+## Live Demo
+
+[View NutriPlanner Website](https://nusibanasser.github.io/Nutritional-Meal-Planner-Website/)
