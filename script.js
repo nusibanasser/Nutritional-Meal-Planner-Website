@@ -38,7 +38,7 @@ var meals = [
         "category":"Breakfast",
         "calories":431,
         "dietType":"Balanced diet",
-        "image":"banana-overnight-oats-3.jpg",
+        "image":"https://cdn.apartmenttherapy.info/image/upload/f_jpg,q_auto:eco,c_fill,g_auto,w_1500,ar_1:1/k%2FPhoto%2FRecipes%2F2025-02-overnight-oats%2Fovernight-oats-484",
         "ingredients":["cup rolled oats 1/2","cup almond milk(or milk of choice)1 ","mashed banana1," ,"tbsp chia seeds 2","Optional toppings: fresh berries- nuts- a drizzle of honey."],
         "steps":["in the mason jar or a bowl, stir together the oats, almond milk, mashed banana, chia seeds ,and cinnamon.",
         "Close the jar (if using) or cover the bowl and shake well, then place in the fridge.",
