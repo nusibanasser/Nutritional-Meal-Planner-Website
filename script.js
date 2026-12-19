@@ -231,7 +231,7 @@ var meals = [
         "category": "Lunch",
         "calories": 280,
         "dietType": "Vegan",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhJkPVwlVt7mJmnUiMiaPSFl4c8ULgY7ku3wWD7fV8kA&s=10",
+        "image": "https://www.crowdedkitchen.com/wp-content/uploads/2026/04/Lentil-Barley-Soup-7.jpg",
         "ingredients": [
             "1 cup Red lentils",
             "1 Carrot (chopped)",
